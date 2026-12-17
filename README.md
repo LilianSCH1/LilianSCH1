@@ -56,12 +56,12 @@ Je pars du problème qu'une fonctionnalité résout, puis je la construis.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧱 <a href="https://github.com/LilianSCH1/popzy">Popzy</a> <img src="https://img.shields.io/badge/Personnel-38bdae?style=flat-square" alt="Projet personnel" /></h3>
-      KIDZY mais simplifié pour les Funko Pop et LEGO : on tape un nom, on choisit l'image trouvée sur le web et l'objet rejoint la vitrine, enregistrée sur l'appareil.
+      <h3>🎧 <a href="https://github.com/LilianSCH1/blindzy">Blindzy</a> <img src="https://img.shields.io/badge/Personnel-38bdae?style=flat-square" alt="Projet personnel" /></h3>
+      Blind test musical entre amis : partie rejointe par code depuis chaque téléphone, playlists Spotify, Deezer, Apple Music ou YouTube Music, et buzzer où le plus rapide prend la main, en temps réel.
       <br/>
-      <a href="https://popzy.neoheberg.fr/">Voir le site</a>
+      <a href="https://blindzy.neoheberg.fr/">Voir le site</a>
       <br/><br/>
-      <sub><b>Next.js · TypeScript · IndexedDB</b></sub>
+      <sub><b>Next.js · TypeScript · [Realtime]</b></sub>
       <p align="right"><img src="https://img.shields.io/badge/oct.%202026-414868?style=flat-square" alt="Octobre 2026" /></p>
     </td>
     <td width="50%" valign="top">
