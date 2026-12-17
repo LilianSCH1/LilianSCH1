@@ -57,7 +57,7 @@ Je pars du problème qu'une fonctionnalité résout, puis je la construis.
   <tr>
     <td width="50%" valign="top">
       <h3>🎧 <a href="https://github.com/LilianSCH1/blindzy">Blindzy</a> <img src="https://img.shields.io/badge/Personnel-38bdae?style=flat-square" alt="Projet personnel" /></h3>
-      Blind test musical entre amis : partie rejointe par code depuis chaque téléphone, playlists Spotify, Deezer, Apple Music ou YouTube Music, et buzzer où le plus rapide prend la main, en temps réel.
+      Blind test musical entre amis : partie rejointe par code depuis chaque téléphone, playlists Spotify, Deezer, Apple / YouTube Music, et buzzer où le plus rapide prend la main, en temps réel.
       <br/>
       <a href="https://blindzy.neoheberg.fr/">Voir le site</a>
       <br/><br/>
