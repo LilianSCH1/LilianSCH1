@@ -14,7 +14,7 @@
   <a href="mailto:lilian.schmitt1@etu.univ-lorraine.fr">
     <img src="https://img.shields.io/badge/Email-FF0000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://portfolio-schmitt.vercel.app/">
+  <a href="https://portfolio-schmitt.neoheberg.fr/">
     <img src="https://img.shields.io/badge/Portfolio-1a1b27?style=for-the-badge&logo=googlechrome&logoColor=38bdae" alt="Portfolio" />
   </a>
   <img src="https://img.shields.io/badge/Ouvert%20aux%20offres%20de%20stage-38bdae?style=for-the-badge&labelColor=1a1b27" alt="Ouvert aux offres de stage" />
